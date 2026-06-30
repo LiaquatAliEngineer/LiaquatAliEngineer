@@ -6,6 +6,8 @@
 - 🌱 I’m currently learning **JavaScript, Advance Web Development, and MERN Stack**
 
 - 👯 I’m looking to collaborate on [Multi-Purpose Smart Calculator](https://elegant-dasik-534360.netlify.app/)
+- 👯 I’m looking to collaborate on[https://strong-nasturtium-ffbf22.netlify.app/]
+- 
 
 - 👨‍💻 All of my projects are available at [https://strong-nasturtium-ffbf22.netlify.app/](https://strong-nasturtium-ffbf22.netlify.app/)
 
